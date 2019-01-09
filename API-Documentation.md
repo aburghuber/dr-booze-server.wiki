@@ -25,7 +25,7 @@
              "error_code":"value",
              "error_reason":"value"
          },
-         {...}
+         {"..."}
      ],
      "user":{
          "username":"value",
