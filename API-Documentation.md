@@ -33,3 +33,23 @@
      }
 }
 ```
+### Login
+
+**Requests:**
+```json
+{
+    "username":"value",
+    "password":"value"
+}
+```
+
+**Response:**
+```json
+{
+    "user":{
+        "username":"value",
+        "email":"value",
+        "otherStuff":"..."
+    }
+}
+```
