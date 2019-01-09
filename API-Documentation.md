@@ -5,27 +5,27 @@
 ### Register
 
 **Requests:**
-`{
-     "username":"value",
-     "email":"value",
-     "password":"value"
+`{\n
+     \t"username":"value",\n
+     \t"email":"value",\n
+     \t"password":"value"\n
 }`
-
+\n
 **Response:**
-`{
-     "error":[
-         {
-             "error_code":"value",
-             "error_reason":"value"
-         },
-         {
-             "error_code":"value",
-             "error_reason":"value"
-         },
-         {...}
-     ],
-     "user":{
-         "username":"value",
-         "email":"value"
-     }
+`{\n
+     \t"error":[\n
+        \t\t {\n
+            \t\t\t "error_code":"value",\n
+            \t\t\t "error_reason":"value"\n
+         \t\t},\n
+         \t\t{\n
+             \t\t\t"error_code":"value",\n
+             \t\t\t"error_reason":"value"\n
+         \t\t},\n
+         \t\t{...}\n
+     \t],\n
+     \t"user":{\n
+         \t\t"username":"value",\n
+         \t\t"email":"value"\n
+     \t}\n
 }`
