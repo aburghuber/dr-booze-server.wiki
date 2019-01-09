@@ -6,22 +6,26 @@
 
 **Requests:**
 `{
-"username":"value",
-"email":"value",
-"password":"value"
+     "username":"value",
+     "email":"value",
+     "password":"value"
 }`
 
 **Response:**
 `{
-"error":[{
-"error_code":"value",
-"error_reason":"value"
-},{
-"error_code":"value",
-"error_reason":"value"
-},{...}],
-"user":{
-"username":"value",
-"email":"value"
-}
+     "error":[
+         {
+             "error_code":"value",
+             "error_reason":"value"
+         },
+         {
+             "error_code":"value",
+             "error_reason":"value"
+         },
+         {...}
+     ],
+     "user":{
+         "username":"value",
+         "email":"value"
+     }
 }`
