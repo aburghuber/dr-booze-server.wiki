@@ -1,10 +1,8 @@
-# Dr. Booze API description.
+# Authentification Services
 
-## Authentification Services
+# Register
 
-### Register
-
-**Requests:**
+### Requests:
 ```json
 {
      "username":"value",
@@ -13,7 +11,7 @@
 }
 ```
 
-**Response:**
+### Response:
 ```json
 {
      "error":[
@@ -33,9 +31,10 @@
      }
 }
 ```
-### Login
+**Note:** In a response the error array and the user object are optional but one of them is required
+## Login
 
-**Requests:**
+### Requests:
 ```json
 {
     "username":"value",
@@ -43,7 +42,7 @@
 }
 ```
 
-**Response:**
+### Response:
 ```json
 {
     "user":{
