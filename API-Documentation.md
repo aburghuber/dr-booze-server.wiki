@@ -1,6 +1,6 @@
 # Authentification Services
 
-# Register
+## Register
 
 ### Requests:
 ```json
