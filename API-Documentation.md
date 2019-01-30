@@ -48,7 +48,10 @@
     "user":{
         "username":"value",
         "email":"value",
-        ...
+    }
+    "error":{
+        "error_code":"value",
+        "error_reason":"value"
     }
 }
 ```
