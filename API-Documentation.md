@@ -48,7 +48,8 @@
         {
             "error_reason": "value",
             "error_code": "value"
-        }
+        },
+        {...}
     ]
 }
 ```
@@ -100,7 +101,8 @@
         {
             "error_reason": "value",
             "error_code": "value"
-        }
+        },
+        {...}
     ]
 }
 ```
