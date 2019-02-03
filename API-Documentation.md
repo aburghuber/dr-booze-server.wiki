@@ -1,4 +1,4 @@
-# authentication Services
+# Authentication Services
 
 ## Register
 ### Request:
@@ -77,12 +77,30 @@
 
 ### Failure:
 
+* Single error:
+
 ```json
 {
     "error": {
-        "error_reason": "login",
-        "error_code": 605
+        "error_reason": "value",
+        "error_code": "value"
     }
 }
+```
 
+* Multiple errors:
+
+```json
+{
+    "error": [
+        {
+            "error_reason": "value",
+            "error_code": "value"
+        },
+        {
+            "error_reason": "value",
+            "error_code": "value"
+        }
+    ]
+}
 ```
