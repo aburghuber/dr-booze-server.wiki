@@ -49,7 +49,7 @@
             "error_reason": "value",
             "error_code": "value"
         },
-        {...}
+        {"..."}
     ]
 }
 ```
@@ -65,6 +65,7 @@
 ```
 
 ### Response:
+1. 
 #### Success:
 
 ```json
@@ -102,7 +103,7 @@
             "error_reason": "value",
             "error_code": "value"
         },
-        {...}
+        {"..."}
     ]
 }
 ```
