@@ -65,7 +65,6 @@
 ```
 
 ### Response:
-1. 
 #### Success:
 
 ```json
@@ -77,7 +76,7 @@
 }
 ```
 
-### Failure:
+#### Failure:
 
 * Single error:
 
