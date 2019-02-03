@@ -1,8 +1,8 @@
-# Authentification Services
+# authentication Services
 
 ## Register
+### Request:
 
-### Requests:
 ```json
 {
      "username":"value",
@@ -12,29 +12,50 @@
 ```
 
 ### Response:
+#### Success:
+
 ```json
 {
-     "error":[
-        {
-            "error_code":"value",
-            "error_reason":"value"
-         },
-         {
-             "error_code":"value",
-             "error_reason":"value"
-         },
-         {"..."}
-     ],
-     "user":{
-         "username":"value",
-         "email":"value"
-     }
+    "user": {
+        "email": "value",
+        "username": "value"
+    }
 }
 ```
-**Note:** In a response the error array and the user object are optional but one of them is required
-## Login
 
-### Requests:
+#### Failure:
+
+* Single error:
+
+```json
+{
+    "error": {
+        "error_reason": "value",
+        "error_code": "value"
+    }
+}
+```
+
+* Multiple errors:
+
+```json
+{
+    "error": [
+        {
+            "error_reason": "value",
+            "error_code": "value"
+        },
+        {
+            "error_reason": "value",
+            "error_code": "value"
+        }
+    ]
+}
+```
+
+## Login
+### Request:
+
 ```json
 {
     "username":"value",
@@ -43,15 +64,25 @@
 ```
 
 ### Response:
+#### Success:
+
 ```json
 {
-    "user":{
-        "username":"value",
-        "email":"value",
-    },
-    "error":{
-        "error_code":"value",
-        "error_reason":"value"
+    "user": {
+        "email": "value",
+        "username": "value"
     }
 }
+```
+
+### Failure:
+
+```json
+{
+    "error": {
+        "error_reason": "login",
+        "error_code": 605
+    }
+}
+
 ```
