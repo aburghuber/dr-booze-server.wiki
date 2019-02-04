@@ -1,6 +1,6 @@
 # Authentication Services
 
-## Errors
+### Errors
 **Note**: One of the following responses may appear if a request is invalid.
 * Single error:
 
@@ -77,6 +77,39 @@
 
 2. The details have been inserted
 
+```json
+{
+    "person": {
+        "birthday": "value",
+        "firstName": "value",
+        "lastName": "value",
+        "gender": "value",
+        "weight": "value",
+        "height": "value"
+    },
+    "user": {
+        "email": "value",
+        "username": "value"
+    }
+}
+```
+
+## Insert Details
+### Request:
+
+```json
+{
+    "email": "value",
+    "firstName": "value",
+    "lastName": "value",
+    "gender": "value",
+    "birthday": "value",
+    "height": "value",
+    "weight": "value"
+}
+```
+
+### Response:
 ```json
 {
     "person": {
