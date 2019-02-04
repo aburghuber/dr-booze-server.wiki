@@ -126,3 +126,39 @@
     }
 }
 ```
+
+## Update Details
+### Request:
+
+```json
+{
+    "username": "value",
+    "email": "value",
+    "password": "value",
+    "firstName": "value",
+    "lastName": "value",
+    "gender": "value",
+    "birthday": "value",
+    "height": "value",
+    "weight": "value"
+}
+```
+
+### Response:
+
+```json
+{
+    "person": {
+        "birthday": "value",
+        "firstName": "value",
+        "lastName": "value",
+        "gender": "value",
+        "weight": "value",
+        "height": "value"
+    },
+    "user": {
+        "email": "value",
+        "username": "value"
+    }
+}
+```
