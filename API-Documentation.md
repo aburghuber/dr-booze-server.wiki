@@ -64,9 +64,29 @@
 ```
 
 ### Response:
+1. The details have NOT been inserted
 
 ```json
 {
+    "user": {
+        "email": "value",
+        "username": "value"
+    }
+}
+```
+
+2. The details have been inserted
+
+```json
+{
+    "person": {
+        "birthday": "value",
+        "firstName": "value",
+        "lastName": "value",
+        "gender": "value",
+        "weight": "value",
+        "height": "value"
+    },
     "user": {
         "email": "value",
         "username": "value"
