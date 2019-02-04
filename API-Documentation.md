@@ -94,7 +94,7 @@
 }
 ```
 
-## Insert Details
+## Insert details
 ### Request:
 
 ```json
@@ -127,7 +127,7 @@
 }
 ```
 
-## Update Details
+## Update details
 ### Request:
 
 ```json
