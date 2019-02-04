@@ -1,7 +1,7 @@
 # Authentication Services
 
 ### Errors
-**Note**: One of the following responses may appear if a request is invalid.
+**Note:** One of the following responses may appear if a request is invalid.
 * Single error:
 
 ```json
