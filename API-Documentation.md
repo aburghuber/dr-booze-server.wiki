@@ -1,30 +1,7 @@
 # Authentication Services
 
-## Register
-### Request:
-
-```json
-{
-     "username":"value",
-     "email":"value",
-     "password":"value"
-}
-```
-
-### Response:
-#### Success:
-
-```json
-{
-    "user": {
-        "email": "value",
-        "username": "value"
-    }
-}
-```
-
-#### Failure:
-
+## Errors
+**Note**: One of the following responses may appear if a request is invalid.
 * Single error:
 
 ```json
@@ -51,6 +28,28 @@
         },
         {"..."}
     ]
+}
+```
+
+## Register
+### Request:
+
+```json
+{
+     "username":"value",
+     "email":"value",
+     "password":"value"
+}
+```
+
+### Response:
+
+```json
+{
+    "user": {
+        "email": "value",
+        "username": "value"
+    }
 }
 ```
 
@@ -65,7 +64,6 @@
 ```
 
 ### Response:
-#### Success:
 
 ```json
 {
@@ -73,36 +71,5 @@
         "email": "value",
         "username": "value"
     }
-}
-```
-
-#### Failure:
-
-* Single error:
-
-```json
-{
-    "error": {
-        "error_reason": "value",
-        "error_code": "value"
-    }
-}
-```
-
-* Multiple errors:
-
-```json
-{
-    "error": [
-        {
-            "error_reason": "value",
-            "error_code": "value"
-        },
-        {
-            "error_reason": "value",
-            "error_code": "value"
-        },
-        {"..."}
-    ]
 }
 ```
