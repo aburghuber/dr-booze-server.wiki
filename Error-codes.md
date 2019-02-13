@@ -4,7 +4,7 @@
 602      username/email already taken <br>
 603      value size to long/short<br>
 604      value invalid<br>
-607      user not found<br>
+607      not found<br>
 699      other<br>
 
 ## Login
